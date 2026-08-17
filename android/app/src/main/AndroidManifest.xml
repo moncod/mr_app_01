@@ -1,4 +1,19 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Biometric / Fingerprint authentication -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <!-- Fallback for older devices (API < 28) -->
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+
+    <!-- Local push notifications (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Required for exact-time scheduled notifications -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <!-- Keep scheduled alarms alive across device reboots -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <!-- INTERNET -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:label="monrock_app_01"
         android:name="${applicationName}"
@@ -20,6 +35,10 @@
               android:name="io.flutter.embedding.android.NormalTheme"
               android:resource="@style/NormalTheme"
               />
+            <!-- Google AdMob App ID (test ID — replace with your real ID before publishing) -->
+            <meta-data
+                android:name="com.google.android.gms.ads.APPLICATION_ID"
+                android:value="ca-app-pub-3940256099942544~3347511713"/>
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
