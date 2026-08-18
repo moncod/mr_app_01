@@ -9,7 +9,7 @@ import '../../theme/app_theme.dart';
 import '../../utils/formatters.dart';
 import '../../controllers/notification_controller.dart';
 import '../../widgets/app_sidebar.dart';
-// import '../../widgets/banner_ad_widget.dart';
+import '../../widgets/banner_ad_widget.dart';
 import '../../widgets/expense_analytics.dart';
 import '../../widgets/expense_list_tile.dart';
 import '../../widgets/export_bottom_sheet.dart';
@@ -32,7 +32,7 @@ class HomeScreen extends StatelessWidget {
       // ── Banner Ad ──────────────────────────────────────────────────────────
       bottomNavigationBar: const SafeArea(
         top: false,
-        child: Text('BannerAdWidget()'),
+        child: BannerAdWidget(),
       ),
       body: SafeArea(
         bottom: false,

@@ -6,7 +6,7 @@ import 'controllers/notification_controller.dart';
 import 'controllers/theme_controller.dart';
 import 'screens/home/home_screen.dart';
 import 'screens/lock/app_lock_screen.dart';
-// import 'services/ad_service.dart';
+import 'services/ad_service.dart';
 import 'services/auth_service.dart';
 import 'services/hive_service.dart';
 import 'services/iap_service.dart';
@@ -22,7 +22,7 @@ void main() async {
   await NotificationService.init();
   await LocalNotificationService.init();
   await IapService.init();
-  // await AdService.init();
+  await AdService.init();
   runApp(
     EasyLocalization(
       supportedLocales: const [Locale('en'), Locale('km')],
